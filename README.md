@@ -540,19 +540,7 @@ The analysis was conducted using Python-based scientific computing tools.
 
 The repository is organised to provide access to the analysis notebook, research documentation and generated results.
 
-```text
-TCGA-BRCA-Alternative-RNA-Splicing-Analysis/
-│
-├── README.md
-│
-├── research_summary.md
-│
-├── references.md
-│
-├── Breast_Cancer_Alternative_RNA_Splicing_Analysis_Revised.ipynb
-│
-└── BRCA_Alternative_Splicing_Analysis_Results.zip
-```
+
 
 The results archive contains the exported statistical tables, quality-control summaries, annotation outputs and generated figures.
 
