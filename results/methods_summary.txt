@@ -1,0 +1,31 @@
+METHODS SUMMARY
+Input: PSI_download_BRCA.zip
+Data file: PSI_download_BRCA.txt
+Raw dimensions: 28757 rows x 1220 columns
+Embedded annotation rows separated: 13
+Event records retained: 28744
+Patient/sample columns identified by TCGA_ prefix: 1207
+
+PSI processing:
+- Values parsed numerically; blank/null/non-numeric values represented as missing.
+- PSI values outside [0, 1] converted to missing.
+- No PSI imputation performed.
+- Duplicate event IDs retained with unique row keys; original IDs preserved.
+- Empty event rows retained and reported.
+
+Variability filter: >= 30.0% coverage and >= 30 valid observations.
+Stage association: Kruskal-Wallis H test across Stage I, II, III, IV.
+Eligibility: >= 10 observations in every stage (minimum total >= 40).
+Multiple testing: Benjamini-Hochberg FDR; threshold < 0.05.
+Effect size: exploratory epsilon-squared max(0, (H-k+1)/(n-k)).
+Tumor-versus-normal comparison: not performed; the export does not provide unambiguous tissue-type classification.
+Tumor_Status was treated only as a clinical annotation. The 113 _Norm-suffix columns have missing stage and are excluded from stage tests.
+
+Execution time (UTC): 2026-12-13T09:57:13.389963+00:00
+
+FOLLOW-UP ANALYSES (executed outputs)
+- PSI boundary diagnostics: proportions at exact 0, exact 1, <=0.05 and >=0.95, by stage, for primary FDR-significant events.
+- Dunn post-hoc: 384 pairwise comparisons retained; BH correction applied across retained comparisons. Comparisons for 9 events were withheld when pooled tie correction < 0.05, because asymptotic Dunn inference is unreliable under severe ties.
+- Boundary-exclusion sensitivity: exact PSI 0 and 1 excluded; 60 events met the >=10-per-stage rule and 58 were FDR-significant in this separate analysis.
+- Event annotations and sample/participant identity audits are descriptive.
+- Primary omnibus Kruskal-Wallis tests and their BH correction are retained as the prespecified primary analysis. Follow-up analyses are exploratory.

@@ -1,0 +1,10 @@
+Event_ID,Gene_symbol,Pooled_tie_correction,Reason
+2774,MAST2,0.002811621368322359,Withheld: severe PSI ties make the asymptotic Dunn variance unreliable
+64563,MAP4,0.0029069767441860517,Withheld: severe PSI ties make the asymptotic Dunn variance unreliable
+67282,EIF2A,0.01413740366535321,Withheld: severe PSI ties make the asymptotic Dunn variance unreliable
+22668,SLC26A10,0.006269578742141069,Withheld: severe PSI ties make the asymptotic Dunn variance unreliable
+17179,RAD9A,0.019534337468858354,Withheld: severe PSI ties make the asymptotic Dunn variance unreliable
+7656,OAZ3,0.023855856869929193,Withheld: severe PSI ties make the asymptotic Dunn variance unreliable
+74334,CYFIP2,0.0060544780463890335,Withheld: severe PSI ties make the asymptotic Dunn variance unreliable
+71018,TMA16,0.005602231100775512,Withheld: severe PSI ties make the asymptotic Dunn variance unreliable
+85172,EFR3A,0.029570916417560822,Withheld: severe PSI ties make the asymptotic Dunn variance unreliable

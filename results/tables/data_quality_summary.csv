@@ -1,0 +1,13 @@
+Metric,Value
+Total event records,28744.0
+Patient/sample columns,1207.0
+Total possible PSI cells,34694008.0
+Valid PSI observations,33440685.0
+Missing PSI values,1253323.0
+Missing PSI percentage,3.612505652272865
+Events with <30% coverage,0.0
+Events with no valid PSI,0.0
+Non-numeric PSI cells converted to missing,0.0
+Out-of-range PSI cells converted to missing,0.0
+Duplicate original event IDs,0.0
+Empty event records retained,0.0

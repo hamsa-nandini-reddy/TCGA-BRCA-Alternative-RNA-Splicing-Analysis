@@ -1,0 +1,44 @@
+ANALYSIS SUMMARY — GENERATED FROM EXECUTED DATA
+Input file: PSI_download_BRCA.zip
+Raw data dimensions: 28757 rows x 1220 columns
+Clinical annotation rows: 13
+Splicing event records: 28744
+Patient/sample columns: 1207
+Valid PSI measurements: 33,440,685
+Missing PSI measurements: 1,253,323 (3.61%)
+Events with <30% PSI coverage: 0
+Events meeting variability criteria: 28,744
+Events eligible and tested for stage association: 28,734
+Events not tested: 10
+Events meeting FDR < 0.05: 73
+Top significant event IDs: 2774, 64563, 67282, 28499, 21391, 13205, 22668, 10335, 17179, 7656
+Genes represented among significant events (top 10): MAST2, MAP4, EIF2A, FOS, TMEM106C, SLC26A10, ABLIM1, OAZ3, TMEM63B, COA6
+
+Stage group counts:
+ Stage_Group  Patient_count  Percentage_of_all_samples
+     Stage I            182                  15.078708
+    Stage II            619                  51.284176
+   Stage III            248                  20.546810
+    Stage IV             20                   1.657001
+Unclassified             13                   1.077051
+     Missing            125                  10.356255
+
+Event category summary:
+splice_type               Event_type  Total_events  Percentage_of_events
+         ES            Exon skipping         12988             45.185082
+         AT     Alternate terminator          3715             12.924436
+         AP       Alternate promoter          3480             12.106874
+         AA       Alternate acceptor          3215             11.184943
+         RI          Retained intron          2652              9.226273
+         AD          Alternate donor          2624              9.128862
+         ME Mutually exclusive exons            70              0.243529
+
+Interpretation safeguard: These are observational associations. No tumour-versus-normal comparison was performed. Tumor_Status was not interpreted as tissue type. FDR-significant results, if any, are candidate associations requiring independent and transcript-level validation.
+
+FOLLOW-UP OUTPUT COUNTS
+Dunn pairwise comparisons retained: 384
+Retained Dunn comparisons with BH FDR < 0.05: 189
+Events withheld from Dunn inference for severe ties: 9
+Boundary-exclusion events tested: 60
+Boundary-exclusion events with BH FDR < 0.05: 58
+Caution: boundary-exclusion changes the analysed observations and is a sensitivity analysis, not a replacement for the primary test. Dunn comparisons are exploratory and withheld under severe ties.

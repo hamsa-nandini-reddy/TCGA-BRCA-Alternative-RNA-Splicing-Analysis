@@ -1,0 +1,6 @@
+Metric,Count
+Sample columns,1207
+Distinct parsed TCGA participant IDs,1094
+Sample columns without parsed participant ID,0
+Norm-suffix sample columns,113
+Norm-suffix columns with missing stage,113

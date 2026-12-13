@@ -1,0 +1,36 @@
+Field,Value
+Input_dataset_path,PSI_download_BRCA.zip
+Input_dataset_filename,PSI_download_BRCA.zip
+Input_SHA256,fc769219839bde628946f4cae2c1a4693306dc645f7c74f5185570cbcc155764
+Loaded_data_file,BRCA_Alternative_Splicing_Analysis/input_extracted/PSI_download_BRCA.txt
+Raw_dataframe_rows,28757
+Raw_dataframe_columns,1220
+Annotation_rows,13
+Splicing_event_records,28744
+Patient_sample_columns,1207
+Python_version,3.13.18
+pandas_version,2.2.3
+numpy_version,2.4.6
+scipy_version,1.16.3
+statsmodels_version,0.15.0
+matplotlib_version,3.10.0
+seaborn_version,0.13.2
+Primary_statistical_test,Kruskal-Wallis H test
+Multiple_testing_correction,Benjamini-Hochberg FDR
+FDR_threshold,0.05
+Minimum_observations_per_stage,10
+Minimum_overall_observations,40
+Variability_minimum_coverage_percent,30.0
+Variability_minimum_valid_observations,30
+Execution_timestamp_UTC,2026-12-13T09:57:13.389963+00:00
+Tumor_vs_normal_analysis,Not performed; tissue type not unambiguously classified
+Stage_group_counts_from_analysis,"{""Stage II"": 619, ""Stage III"": 248, ""Stage I"": 182, ""nan"": 125, ""Stage IV"": 20, ""Unclassified"": 13}"
+Stage_IV_source_sample_count,20
+Norm_suffix_sample_columns,113
+Norm_suffix_with_missing_stage,113
+Kruskal_all_identical_group_values,Recorded as H=0 and p=1; not discarded as an error
+Additional_analysis_1,PSI boundary proportions and stage-wise distribution diagnostics among primary FDR-significant events
+Additional_analysis_2,Tie-corrected Dunn pairwise post-hoc tests; BH correction across all generated event-pair comparisons
+Additional_analysis_3,Boundary-exclusion sensitivity analysis; exact PSI 0 and 1 excluded; minimum 10 interior observations per stage
+Additional_analysis_4,Significant-event annotation details and TCGA participant/sample identity audit
+Posthoc_interpretation,Exploratory follow-up; primary Kruskal-Wallis analysis remains unchanged
